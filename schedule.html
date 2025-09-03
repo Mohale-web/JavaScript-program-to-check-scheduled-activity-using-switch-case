@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weekly Activities</title>
+</head>
+<body>
+    <h2>Weekly Activities</h2>
+    <label for="dayInput">Enter a day of the week:</label>
+    <input type="text" id="dayInput" placeholder="e.g. Monday">
+    <button onclick="showActivity()">Show Activity</button>
+
+    <p id="results"></p>
+
+    <script>
+        function showActivity() {
+            let day = document.getElementById("dayInput").value.toLowerCase();
+            let activity;
+
+            switch (day) {
+                case "monday":
+                    activity = "Web development";
+                    break;
+                case "tuesday":
+                    activity = "No class";
+                    break;
+                case "wednesday":
+                    activity = "Web development";
+                    break;
+                case "thursday":
+                    activity = "IT Support";
+                    break;
+                case "friday":
+                    activity = "IT Support";
+                    break;
+                case "saturday":
+                    activity = "Python projects";
+                    break;
+                case "sunday":
+                    activity = "Go to church and chill";
+                    break;
+                default:
+                    activity = "Invalid day. Please type a correct day (e.g. Monday).";
+            }
+
+            document.getElementById("results").innerText = "Activity: " + activity;
+        }
+    </script>
+</body>
+</html>
